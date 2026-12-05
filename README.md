@@ -30,4 +30,18 @@ Estrutura: interface `IVeiculo`, classe abstrata `Veiculo` e as classes `VPassei
 - Entrada de dados via `Scanner`
 ---
 
+### Meu Primeiro Programa com o padrão MVC e DAO
+📄[Link](ProjetoMVC2_MariaClara/src)
+
+Esse foi meu primeiro projeto utilizando o padrão MVC (Model, View, Controller) e DAO (Data Access Objects), onde crio uma janela com o JFrame do WindowBuilder em que é realizado um login de usuário.
+
+Estrutura: Aplicação "Principal", controller "Controlador", dao "UsuarioDAO", model "Usuario" e view "TelaLogin".
+
+**Conceitos praticados:**
+- MVC 
+- DAO (Data Access Object)
+- POO
+- Swing
+- Tratamento de Exceções
+---
 Mais ainda está por vir!
